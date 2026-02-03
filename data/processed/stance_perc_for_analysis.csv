@@ -1,0 +1,17 @@
+company,stance,stance_count,stance_percentage
+Disney,Exploration,6,8.3333
+Disney,Adoption,16,22.2222
+Disney,Neutral,25,34.7222
+Disney,Risk,25,34.7222
+Netflix,Risk,11,10.4762
+Netflix,Adoption,12,11.4286
+Netflix,Exploration,12,11.4286
+Netflix,Neutral,70,66.6667
+Paramount,Exploration,2,4.3478
+Paramount,Adoption,10,21.7391
+Paramount,Neutral,13,28.2609
+Paramount,Risk,21,45.6522
+Warner Bros Discovery,Exploration,2,5.5556
+Warner Bros Discovery,Adoption,6,16.6667
+Warner Bros Discovery,Neutral,13,36.1111
+Warner Bros Discovery,Risk,15,41.6667

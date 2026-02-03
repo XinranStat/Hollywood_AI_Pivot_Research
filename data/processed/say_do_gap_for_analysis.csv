@@ -1,0 +1,74 @@
+company,filing_ym,say_volume,do_volume
+Disney,2023-02,0,1
+Disney,2023-03,0,1
+Disney,2023-05,15,2
+Disney,2023-06,0,1
+Disney,2023-07,0,1
+Disney,2023-08,0,1
+Disney,2023-09,3,2
+Disney,2023-11,0,6
+Disney,2023-12,8,0
+Disney,2024-01,0,1
+Disney,2024-02,0,4
+Disney,2024-03,0,1
+Disney,2024-04,0,1
+Disney,2024-05,0,1
+Disney,2024-08,0,1
+Disney,2024-10,0,1
+Disney,2024-11,12,2
+Disney,2025-01,0,3
+Disney,2025-02,2,0
+Disney,2025-05,0,1
+Disney,2025-06,4,2
+Disney,2025-08,0,1
+Disney,2025-09,4,1
+Disney,2025-11,24,3
+Disney,2025-12,0,1
+Netflix,2023-01,0,1
+Netflix,2023-10,0,2
+Netflix,2023-12,3,0
+Netflix,2024-04,2,0
+Netflix,2024-06,0,1
+Netflix,2024-07,12,1
+Netflix,2024-10,10,1
+Netflix,2024-12,7,0
+Netflix,2025-04,16,2
+Netflix,2025-07,24,1
+Netflix,2025-10,22,4
+Netflix,2025-12,9,4
+Netflix,2026-01,0,4
+Paramount,2022-12,2,0
+Paramount,2023-02,0,2
+Paramount,2023-04,0,1
+Paramount,2023-05,2,0
+Paramount,2023-08,4,3
+Paramount,2023-12,3,0
+Paramount,2024-02,0,1
+Paramount,2024-03,0,1
+Paramount,2024-04,0,1
+Paramount,2024-06,0,2
+Paramount,2024-07,0,2
+Paramount,2024-08,2,3
+Paramount,2024-11,0,1
+Paramount,2024-12,17,0
+Paramount,2025-02,0,1
+Paramount,2025-03,2,0
+Paramount,2025-05,0,1
+Paramount,2025-06,2,0
+Paramount,2025-08,0,1
+Paramount,2025-11,12,1
+Paramount,2025-12,0,2
+Paramount,2026-01,0,2
+Warner Bros Discovery,2023-05,0,1
+Warner Bros Discovery,2023-09,0,1
+Warner Bros Discovery,2023-11,0,1
+Warner Bros Discovery,2023-12,7,0
+Warner Bros Discovery,2024-02,0,1
+Warner Bros Discovery,2024-05,19,0
+Warner Bros Discovery,2024-12,8,1
+Warner Bros Discovery,2025-01,0,1
+Warner Bros Discovery,2025-03,0,1
+Warner Bros Discovery,2025-06,0,2
+Warner Bros Discovery,2025-11,2,2
+Warner Bros Discovery,2025-12,0,3
+Warner Bros Discovery,2026-01,0,1
